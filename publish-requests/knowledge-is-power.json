@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "QUOTE-PRESTIGE-THEME-111",
+  "slug": "knowledge-is-power",
+  "parent_map": "learn/quote-prestige/series",
+  "cover": "assets/quote-prestige/knowledge-is-power-cover.webp",
+  "marker": "QP_PUBLIC15_111_KNOWLEDGE_POWER_20261208_V1",
+  "job_id": "QP111-PUBLIC15-CONTENT-ADD-20261208-001"
+}
