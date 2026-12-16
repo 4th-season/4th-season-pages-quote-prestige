@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "QUOTE-PRESTIGE-THEME-112",
+  "slug": "government-of-the-people",
+  "parent_map": "learn/quote-prestige/series",
+  "cover": "assets/quote-prestige/government-of-the-people-cover.webp",
+  "marker": "QP_PUBLIC15_112_GOVERNMENT_OF_THE_PEOPLE_20261216_V1",
+  "job_id": "QP112-PUBLIC15-CONTENT-ADD-20261216-001"
+}
